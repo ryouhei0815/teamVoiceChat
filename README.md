@@ -73,4 +73,4 @@ Alice と Bob はお互いの声もチャットも届かなくなります。
 
 ## ライセンス
 
-All Rights Reserved
+[0BSD](LICENSE)
