@@ -12,7 +12,12 @@ PvP やチーム対抗戦で、相手チームに声や会話が漏れないよ�
 | Forge | 47 以降 |
 | Simple Voice Chat | 1.20.1-2.5.0 以降（必須） |
 
-サーバーとクライアントの両方に、この MOD と Simple Voice Chat を入れてください。
+| 入れる場所 | 必要なもの |
+|---|---|
+| サーバー | この MOD + Simple Voice Chat |
+| クライアント | Simple Voice Chat のみ（この MOD は不要） |
+
+この MOD はサーバー側だけで動きます。
 
 ## 機能
 
